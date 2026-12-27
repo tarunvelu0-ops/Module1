@@ -1,0 +1,6 @@
+a = int(input("Enter the real part: "))
+b = int(input("Enter the imaginary part: "))
+x = complex(a, b)
+print(x)
+print(x.real)
+print(x.imag)
